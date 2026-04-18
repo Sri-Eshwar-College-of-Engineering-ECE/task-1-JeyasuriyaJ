@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Healthcare Information Portal</h1>
+        <p>Dynamic Patient Management System</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <button id="loadBtn">Load Patients</button>
+            <button id="addBtn">Add Patient</button>
+        </section>
+
+        <section id="stats" class="stats-grid">
+            <article class="stat-card">
+                <h3>Total Patients</h3>
+                <p id="totalCount">0</p>
+            </article>
+            <article class="stat-card">
+                <h3>Average Age</h3>
+                <p id="avgAge">0</p>
+            </article>
+            <article class="stat-card">
+                <h3>Status</h3>
+                <p id="status">Ready</p>
+            </article>
+        </section>
+
+        <section id="patients" class="patients-grid"></section>
+
+        <aside id="addForm" class="modal hidden">
+            <form id="patientForm">
+                <h2>Add New Patient</h2>
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="number" id="age" placeholder="Age" required>
+                <input type="text" id="disease" placeholder="Disease" required>
+                <input type="date" id="date" required>
+                <div class="form-actions">
+                    <button type="submit">Submit</button>
+                    <button type="button" id="cancelBtn">Cancel</button>
+                </div>
+            </form>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Healthcare Portal - Async Data Management</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
